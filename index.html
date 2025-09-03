@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three.js Video Texture Demo</title>
+    <meta name="description" content="Interactive Three.js demo with video textures, snow effects, and OrbitControls">
+    <meta name="author" content="SHINE DARK">
+    
+    <!-- Updated CSP to allow Vercel CDN -->
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self'; 
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://unpkg.com https://cdn.jsdelivr.net; 
+        style-src 'self' 'unsafe-inline'; 
+        media-src 'self' blob: data: https://naetb5ccw3lndeod.public.blob.vercel-storage.com https://*.vercel-storage.com; 
+        img-src 'self' data: blob:; 
+        connect-src 'self' https://unpkg.com https://cdn.jsdelivr.net https://naetb5ccw3lndeod.public.blob.vercel-storage.com;
+    ">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #000;
+            color: #fff;
+            overflow-x: hidden;
+        }
+        
+        #container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+        }
+        
+        #controls {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            z-index: 100;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid #fff;
+        }
+        
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+        
+        .control-group {
+            margin-bottom: 10px;
+        }
+        
+        button {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid #fff;
+            color: #fff;
+            padding: 8px 16px;
+            margin: 5px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        
+        button:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.05);
+        }
+        
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        .status {
+            color: #51cf66;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            #controls {
+                width: calc(100vw - 40px);
+                left: 20px;
+                right: 20px;
+            }
+            
+            h1 {
+                font-size: 1.2rem;
+            }
+            
+            button {
+                font-size: 0.8rem;
+                padding: 6px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="container"></div>
+    
+    <div id="controls">
+        <h1>🎬 Three.js Video Demo</h1>
+        
+        <div class="control-group">
+            <button id="playBtn">▶️ Play Video</button>
+            <button id="muteBtn">🔇 Mute</button>
+        </div>
+        
+        <div class="control-group">
+            <button id="snowBtn">❄️ Snow Effect</button>
+            <button id="stopSnowBtn" style="display:none;">🛑 Stop Snow</button>
+        </div>
+        
+        <div class="control-group">
+            <button id="wireframeBtn">📐 Toggle Wireframe</button>
+            <button id="resetBtn">🔄 Reset Camera</button>
+        </div>
+        
+        <div class="status" id="status">Ready to play</div>
+    </div>
+
+    <script type="module" src="demo.js"></script>
+</body>
+</html>
