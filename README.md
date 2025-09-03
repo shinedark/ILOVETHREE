@@ -1,6 +1,8 @@
-# 🎬 Three.js Video Texture Demo
+# 🎬 ILOVETHREE
 
 A clean, minified Three.js demonstration featuring video textures, particle snow effects, and interactive camera controls. Perfect for learning WebGL concepts or integrating into your own projects.
+
+**Created with ❤️ by SHINE DARK** - Visit us at [www.shinedarkmusic.com](https://www.shinedarkmusic.com)
 
 ![Demo Preview](https://img.shields.io/badge/Three.js-Video%20Texture-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -22,8 +24,8 @@ A clean, minified Three.js demonstration featuring video textures, particle snow
 
 ### Option 1: Clone and Run
 ```bash
-git clone https://github.com/shinedark/three-js-video-texture-demo.git
-cd three-js-video-texture-demo
+git clone https://github.com/shinedark/ILOVETHREE.git
+cd ILOVETHREE
 npx serve .
 ```
 
@@ -35,7 +37,7 @@ npx serve .
 ### Option 3: Use as CDN
 ```html
 <script type="module">
-import { VideoTextureDemo } from 'https://cdn.jsdelivr.net/gh/shinedark/three-js-video-texture-demo@main/demo.js';
+import { VideoTextureDemo } from 'https://cdn.jsdelivr.net/gh/shinedark/ILOVETHREE@main/demo.js';
 
 const demo = new VideoTextureDemo('container', {
     videoUrl: 'path/to/your/video.mp4',
@@ -208,7 +210,7 @@ npm run build
 
 ### Project Structure
 ```
-three-js-video-texture-demo/
+ILOVETHREE/
 ├── index.html          # Main HTML file with CSP
 ├── demo.js             # Core demo class
 ├── package.json        # Package configuration
@@ -255,17 +257,18 @@ MIT License - feel free to use in personal and commercial projects.
 ## 🙏 Credits
 
 - **Three.js**: Amazing 3D library
-- **SHINE DARK**: Original implementation and optimization
+- **SHINE DARK**: Original implementation and optimization - [www.shinedarkmusic.com](https://www.shinedarkmusic.com)
 - **Community**: Inspiration and feedback
 
 ## 🔗 Links
 
-- [Live Demo](https://shinedark.dev)
+- [Live Demo](https://www.shinedarkmusic.com)
+- [SHINE DARK Music](https://www.shinedarkmusic.com)
 - [Three.js Documentation](https://threejs.org/docs/)
 - [WebGL Fundamentals](https://webglfundamentals.org/)
 
 ---
 
-**Made with ❤️ by SHINE DARK**
+**Made with ❤️ by SHINE DARK** - [www.shinedarkmusic.com](https://www.shinedarkmusic.com)
 
 *If this demo helped you, consider giving it a ⭐ on GitHub!*

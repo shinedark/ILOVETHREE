@@ -1,5 +1,5 @@
 {
-  "name": "three-js-video-texture-demo",
+  "name": "ilovethree",
   "version": "1.0.0",
   "description": "A minified Three.js demo with video textures, snow effects, and OrbitControls - ready to use in any project",
   "main": "index.html",
@@ -18,11 +18,11 @@
     "snow-effect",
     "minified"
   ],
-  "author": "SHINE DARK",
+  "author": "SHINE DARK (www.shinedarkmusic.com)",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/shinedark/three-js-video-texture-demo.git"
+    "url": "https://github.com/shinedark/ILOVETHREE.git"
   },
   "dependencies": {
     "three": "^0.160.0"
